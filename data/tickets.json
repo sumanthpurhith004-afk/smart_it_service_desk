@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "emp": "suman",
+        "dept": "it",
+        "issue": "system slow",
+        "category": "minor",
+        "priority": "P3",
+        "status": "Open"
+    },
+    {
+        "id": 2,
+        "emp": "System",
+        "dept": "IT",
+        "issue": "Disk Full",
+        "category": "Monitoring",
+        "priority": "P3",
+        "status": "Open"
+    }
+]
